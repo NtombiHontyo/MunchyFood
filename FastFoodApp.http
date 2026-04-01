@@ -1,0 +1,34 @@
+@FastFoodApp_HostAddress = http://localhost:5271
+
+GET {{FastFoodApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{FastFoodApp_HostAddress}}/outlet/
+Accept: application/json
+
+###
+GET {{FastFoodApp_HostAddress}}/outlet/2
+Accept: application/json
+
+###
+POST {{FastFoodApp_HostAddress}}/outlet/
+Content-Type: application/json
+
+{
+    "Name": "Nandos",
+    "IsHalaal": true
+}
+###
+PUT {{FastFoodApp_HostAddress}}/outlet/2
+Content-Type: application/json
+
+{
+    "id": 2,
+    "Name": "KFC",
+    "IsHalaal": true
+}
+###
+DELETE {{FastFoodApp_HostAddress}}/outlet/3
+
+###
